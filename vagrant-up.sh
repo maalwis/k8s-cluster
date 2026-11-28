@@ -1,4 +1,9 @@
 #!/bin/bash
+set -e
 
-cd ./vagrant
-vagrant up --provider=virtualbox
+cd "$(dirname "$0")/vagrant"
+
+echo "Starting Kubernetes VMs..."
+vagrant up
+
+echo "All VMs started."
